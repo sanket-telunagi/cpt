@@ -1,0 +1,14 @@
+# Solution for 3561. Resulting String After Adjacent Removals
+# Platform: LeetCode
+# Date: 2026-12-05
+#
+
+class Solution:
+    def resultingString(self, s: str) -> str:
+        stk = []
+        for c in s:
+            if stk and abs(ord(stk[-1]) - ord(c)) in (1, 25):
+                stk.pop()
+            else:
+                stk.append(c)
+        return "".join(stk)
