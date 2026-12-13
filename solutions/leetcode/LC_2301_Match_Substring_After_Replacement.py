@@ -7,12 +7,12 @@ class Solution:
         n = len(s)
         m = len(sub)
         mp = defaultdict(set)
-        for p in mappings :
+        for p in mappings:
             mp[p[0]].add(p[1])
-        for i in range(n - m + 1) :
-            for j in range(m) :
-                if s[i+j] != sub[j] and s[i + j] not in mp[sub[j]] :
-                    break 
-                if j == m - 1 :
-                    return True 
-        return False 
+        for i in range(n - m + 1):
+            for j in range(m):
+                if s[i + j] != sub[j] and s[i + j] not in mp[sub[j]]:
+                    break
+                if j == m - 1:
+                    return True
+        return False

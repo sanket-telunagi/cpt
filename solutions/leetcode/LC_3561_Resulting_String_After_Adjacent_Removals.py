@@ -3,6 +3,7 @@
 # Date: 2026-12-05
 #
 
+
 class Solution:
     def resultingString(self, s: str) -> str:
         stk = []

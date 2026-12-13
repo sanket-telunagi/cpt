@@ -11,22 +11,20 @@ class Solution:
         longest_decreasing = 1
         longest_decreasing_curr = 1
 
-        i = 0 
+        i = 0
         n = len(nums)
-        for i in range(n -1) :
-            if nums[i+1] > nums[i] and nums[i+1] - nums[i] >= 1:
+        for i in range(n - 1):
+            if nums[i + 1] > nums[i] and nums[i + 1] - nums[i] >= 1:
                 longest_increasing_curr += 1
-            else : 
+            else:
                 longest_increasing_curr = 1
-            
-            if nums[i+1] < nums[i] and nums[i+1] - nums[i] <= -1 :
+
+            if nums[i + 1] < nums[i] and nums[i + 1] - nums[i] <= -1:
                 longest_decreasing_curr += 1
-            else :
+            else:
                 longest_decreasing_curr = 1
-            
+
             longest_increasing = max(longest_increasing, longest_increasing_curr)
             longest_decreasing = max(longest_decreasing, longest_decreasing_curr)
 
         return max(longest_increasing, longest_decreasing)
-        
-        

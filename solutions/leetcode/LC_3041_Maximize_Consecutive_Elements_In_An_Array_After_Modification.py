@@ -3,16 +3,16 @@
 # Date: 2026-11-20
 #
 
-class Solution:
 
+class Solution:
     def maxSelectedElements(self, nums: List[int]) -> int:
         nums.sort()
-        
+
         prev = nums[0]
-        keep = 1  
-        inc = 1   
+        keep = 1
+        inc = 1
         res = 1
-        
+
         for x in nums[1:]:
             if x == prev:
                 inc = keep + 1
@@ -28,7 +28,7 @@ class Solution:
                 keep = 1
                 inc = 1
                 prev = x
-            
+
             res = max(res, keep, inc)
-            
+
         return res

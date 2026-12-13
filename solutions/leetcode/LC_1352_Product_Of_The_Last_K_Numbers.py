@@ -3,18 +3,18 @@
 # Date: 2026-11-23
 #
 
-class ProductOfNumbers:
 
+class ProductOfNumbers:
     def __init__(self):
         self.nums = [1]
         self.size = 0
 
     def add(self, num: int) -> None:
-        if num == 0 :
+        if num == 0:
             self.nums = [1]
-            self.size = 0 
-        else : 
-            self.nums.append(self.nums[-1]*num)
+            self.size = 0
+        else:
+            self.nums.append(self.nums[-1] * num)
             self.size += 1
 
     def getProduct(self, k: int) -> int:
@@ -27,12 +27,9 @@ class ProductOfNumbers:
 # param_2 = obj.getProduct(k)
 
 
-
 class ProductOfNumbers2:
-
     def __init__(self):
         self.stk = []
-        
 
     def add(self, num: int) -> None:
         self.stk.append(num)
@@ -43,7 +40,7 @@ class ProductOfNumbers2:
         # print(self.stk)
         # print(k,self.stk,self.stk[-(k):])
         temp = self.stk[-(k):]
-        for num in temp : 
+        for num in temp:
             res *= num
         return res
 

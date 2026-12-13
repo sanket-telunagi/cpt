@@ -8,8 +8,9 @@ class Solution:
     def minMoves2(self, nums: list[int]) -> int:
         import statistics
         import math
+
         median = math.floor(statistics.median(nums))
-        res = 0 
-        for num in nums : 
+        res = 0
+        for num in nums:
             res += abs(num - median)
         return res
