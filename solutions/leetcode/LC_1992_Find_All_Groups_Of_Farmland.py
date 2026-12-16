@@ -8,16 +8,16 @@ class Solution:
 
         res = []
 
-        for r1 in range(m) :
-            for c1 in range(n) :
-                if land[r1][c1] :
+        for r1 in range(m):
+            for c1 in range(n):
+                if land[r1][c1]:
                     x, y = r1, c1
-                    while x < m and land[x][c1] :
+                    while x < m and land[x][c1]:
                         y = c1
-                        while y < n and land[x][y] :
+                        while y < n and land[x][y]:
                             land[x][y] = 0
                             y += 1
                         x += 1
-                    
-                    res.append([r1, c1, x-1, y -1])
+
+                    res.append([r1, c1, x - 1, y - 1])
         return res
