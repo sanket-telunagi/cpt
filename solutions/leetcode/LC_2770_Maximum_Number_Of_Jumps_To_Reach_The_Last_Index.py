@@ -4,12 +4,11 @@
 #
 
 from functools import cache
-from typing import List
 from math import inf
 
 
 class Solution:
-    def maximumJumps(self, nums: List[int], target: int) -> int:
+    def maximumJumps(self, nums: list[int], target: int) -> int:
         @cache
         def dfs(i):
             if i == len(nums) - 1:

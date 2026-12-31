@@ -2,11 +2,10 @@
 # Platform: LeetCode
 # Date: 2026-06-08
 #
-from typing import List
 
 
 class Solution:
-    def pivotArray(self, nums: List[int], pivot: int) -> List[int]:
+    def pivotArray(self, nums: list[int], pivot: int) -> list[int]:
         a1, a2, a3 = [], [], []
 
         for num in nums:

@@ -3,8 +3,9 @@
 # Date: 2026-01-17
 #
 
-from Typing import List
 from itertools import combinations
+
+from Typing import List
 
 
 class Solution:

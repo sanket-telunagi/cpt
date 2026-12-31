@@ -3,11 +3,9 @@
 # Date: 2026-09-24
 #
 
-from typing import List
-
 
 class Solution:
-    def smallestIndex(self, nums: List[int]) -> int:
+    def smallestIndex(self, nums: list[int]) -> int:
         def digitSum(num):
             res = 0
             while num > 0:
@@ -24,7 +22,7 @@ class Solution:
 
 
 class Solution2:
-    def smallestIndex(self, nums: List[int]) -> int:
+    def smallestIndex(self, nums: list[int]) -> int:
         def digitSum(num):
             res = 0
             while num > 0:
@@ -40,7 +38,7 @@ class Solution2:
 
 
 class Solution3:
-    def smallestIndex(self, nums: List[int]) -> int:
+    def smallestIndex(self, nums: list[int]) -> int:
         def digitSum(num):
             res = 0
             while num > 0:

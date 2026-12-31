@@ -1,8 +1,9 @@
 """Database operations for CP Tracker using TinyDB."""
 
 from pathlib import Path
-from tinydb import TinyDB, Query
-from typing import Optional, List, Dict, Any
+from typing import Any
+
+from tinydb import Query, TinyDB
 
 
 class ProblemDB:
@@ -15,7 +16,7 @@ class ProblemDB:
         self.problems = self.db.table("problems")
         self.Problem = Query()
 
-    def find_problem(self, title: str, platform: str) -> Optional[Dict[str, Any]]:
+    def find_problem(self, title: str, platform: str) -> dict[str, Any] | None:
         """
         Find a problem by title and platform.
 
@@ -55,7 +56,7 @@ class ProblemDB:
         result = doc.copy()
         return result
 
-    def add_problem(self, problem_data: Dict[str, Any]) -> int:
+    def add_problem(self, problem_data: dict[str, Any]) -> int:
         """
         Add a new problem to the database.
 
@@ -67,7 +68,7 @@ class ProblemDB:
         """
         return self.problems.insert(problem_data)
 
-    def update_problem(self, doc_id: int, updates: Dict[str, Any]) -> None:
+    def update_problem(self, doc_id: int, updates: dict[str, Any]) -> None:
         """
         Update an existing problem document.
 
@@ -77,7 +78,7 @@ class ProblemDB:
         """
         self.problems.update(updates, doc_ids=[doc_id])
 
-    def get_all_problems(self) -> List[Dict[str, Any]]:
+    def get_all_problems(self) -> list[dict[str, Any]]:
         """
         Retrieve all problems from the database.
 
@@ -86,7 +87,7 @@ class ProblemDB:
         """
         return self.problems.all()
 
-    def problem_has_language(self, problem: Dict[str, Any], language: str) -> bool:
+    def problem_has_language(self, problem: dict[str, Any], language: str) -> bool:
         """
         Check if a problem already has a solution in the given language.
 

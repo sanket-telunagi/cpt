@@ -3,7 +3,6 @@
 # Date: 2026-04-17
 #
 
-from typing import List
 
 # solution one : bruteforce
 

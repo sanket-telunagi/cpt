@@ -12,4 +12,4 @@ class Solution:
                 h.remove(b)
             else:
                 h.add(b)
-        return list(sorted(h))
+        return sorted(h)

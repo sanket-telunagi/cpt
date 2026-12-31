@@ -3,11 +3,9 @@
 # Date: 2026-01-20
 #
 
-from typing import List
-
 
 class Solution:
-    def minBitwiseArray(self, nums: List[int]) -> List[int]:
+    def minBitwiseArray(self, nums: list[int]) -> list[int]:
         def getValue(num):
             for i in range(1, 2001):
                 if i | i + 1 == num:

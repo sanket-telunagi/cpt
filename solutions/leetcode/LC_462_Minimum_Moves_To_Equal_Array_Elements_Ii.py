@@ -6,8 +6,8 @@
 
 class Solution:
     def minMoves2(self, nums: list[int]) -> int:
-        import statistics
         import math
+        import statistics
 
         median = math.floor(statistics.median(nums))
         res = 0

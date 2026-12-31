@@ -3,12 +3,11 @@
 # Date: 2026-08-02
 #
 
-from typing import List
 from functools import lru_cache
 
 
 class Solution:
-    def stoneGame(self, piles: List[int]) -> bool:
+    def stoneGame(self, piles: list[int]) -> bool:
 
         n = len(piles)
 
@@ -26,5 +25,5 @@ class Solution:
 
 
 class Solution2:
-    def stoneGame(self, piles: List[int]) -> bool:
+    def stoneGame(self, piles: list[int]) -> bool:
         return True

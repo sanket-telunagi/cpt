@@ -2,11 +2,10 @@
 # Platform: LeetCode
 # Date: 2026-07-20
 #
-from typing import List
 
 
 class Solution:
-    def shiftGrid(self, grid: List[List[int]], k: int) -> List[List[int]]:
+    def shiftGrid(self, grid: list[list[int]], k: int) -> list[list[int]]:
         flat = []
         for nums in grid:
             for num in nums:

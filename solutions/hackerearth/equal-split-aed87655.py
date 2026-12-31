@@ -48,8 +48,7 @@ def solve():
         final_states = dp[half_n]
         for w, p in final_states.items():
             current_avg_sum = (p / w) + (total_p - p) / (total_w - w)
-            if current_avg_sum > max_val:
-                max_val = current_avg_sum
+            max_val = max(max_val, current_avg_sum)
 
         results.append(f"{max_val:.6f}")
 

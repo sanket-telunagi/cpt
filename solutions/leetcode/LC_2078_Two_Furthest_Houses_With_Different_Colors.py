@@ -3,11 +3,9 @@
 # Date: 2026-04-20
 #
 
-from typing import List
-
 
 class Solution:
-    def maxDistance(self, colors: List[int]) -> int:
+    def maxDistance(self, colors: list[int]) -> int:
         res = 0
         for idx, num in enumerate(colors):
             if num != colors[0]:

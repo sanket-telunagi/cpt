@@ -4,11 +4,10 @@
 #
 #
 from math import gcd, inf
-from typing import List
 
 
 class Solution:
-    def findGCD(self, nums: List[int]) -> int:
+    def findGCD(self, nums: list[int]) -> int:
         low = int(inf)
         hi = -1
         for num in nums:

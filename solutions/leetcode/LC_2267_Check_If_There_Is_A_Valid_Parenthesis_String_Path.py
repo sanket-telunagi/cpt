@@ -63,9 +63,7 @@ class Solution2:
                 return is_valid
 
             found = False
-            if i + 1 < m and travel(i + 1, j):
-                found = True
-            elif j + 1 < n and travel(i, j + 1):
+            if i + 1 < m and travel(i + 1, j) or j + 1 < n and travel(i, j + 1):
                 found = True
 
             if popped:

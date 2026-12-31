@@ -3,8 +3,6 @@
 # Date: 2026-06-15
 #
 
-from typing import Optional
-
 
 # Definition for singly-linked list.
 class ListNode:
@@ -14,7 +12,7 @@ class ListNode:
 
 
 class Solution:
-    def deleteMiddle(self, head: Optional[ListNode]) -> Optional[ListNode]:
+    def deleteMiddle(self, head: ListNode | None) -> ListNode | None:
         if not head.next:
             return None
 

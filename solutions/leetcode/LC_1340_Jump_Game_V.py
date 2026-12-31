@@ -3,11 +3,9 @@
 # Date: 2026-05-24
 #
 
-from typing import List
-
 
 class Solution:
-    def maxJumps(self, arr: List[int], d: int) -> int:
+    def maxJumps(self, arr: list[int], d: int) -> int:
         seen = dict()
         n = len(arr)
 

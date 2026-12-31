@@ -3,11 +3,10 @@
 # Date: 2026-05-31
 #
 #
-from typing import List
 
 
 class Solution:
-    def asteroidsDestroyed(self, mass: int, nums: List[int]) -> bool:
+    def asteroidsDestroyed(self, mass: int, nums: list[int]) -> bool:
         M = max(nums)
         while nums:
             seen = []
@@ -25,7 +24,7 @@ class Solution:
 
 
 class Solution2:
-    def asteroidsDestroyed(self, mass: int, asteroids: List[int]) -> bool:
+    def asteroidsDestroyed(self, mass: int, asteroids: list[int]) -> bool:
         asteroids.sort()
         for num in asteroids:
             if num > mass:

@@ -20,7 +20,7 @@ class Solution:
 
 class Solution2:
     def maxLength(self, nums: List[int]) -> int:
-        from math import prod, gcd, lcm
+        from math import gcd, lcm, prod
 
         n = len(nums)
         res = 0

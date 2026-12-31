@@ -3,11 +3,9 @@
 # Date: 2026-06-29
 #
 
-from typing import List
-
 
 class Solution:
-    def numOfStrings(self, patterns: List[str], word: str) -> int:
+    def numOfStrings(self, patterns: list[str], word: str) -> int:
         res = 0
         for s in patterns:
             if word.__contains__(s):

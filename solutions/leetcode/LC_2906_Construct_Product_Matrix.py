@@ -2,13 +2,12 @@
 # Platform: LeetCode
 # Date: 2026-03-24
 #
-from typing import List
 
 
 # for each value while going forward we can compute the prefix product by keeping initial value 1, hence every value will be the product of all the previous values
 # later use the same approach while traversing reverse, the running product will be the after product the mutual product will give the required answer
 class Solution:
-    def constructProductMatrix(self, grid: List[List[int]]) -> List[List[int]]:
+    def constructProductMatrix(self, grid: list[list[int]]) -> list[list[int]]:
         MOD = 12345
 
         pref = 1

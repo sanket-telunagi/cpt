@@ -3,11 +3,10 @@
 # Date: 2026-09-13
 #
 from collections import Counter
-from typing import List
 
 
 class Solution:
-    def largestOverlap(self, img1: List[List[int]], img2: List[List[int]]) -> int:
+    def largestOverlap(self, img1: list[list[int]], img2: list[list[int]]) -> int:
         n = len(img1)
         max_overlap = 0
 
@@ -30,7 +29,7 @@ class Solution:
 
 
 class Solution2:
-    def largestOverlap(self, img1: List[List[int]], img2: List[List[int]]) -> int:
+    def largestOverlap(self, img1: list[list[int]], img2: list[list[int]]) -> int:
         n = len(img1)
         max_overlap = 0
 
@@ -53,7 +52,7 @@ class Solution2:
 
 
 class Solution3:
-    def largestOverlap(self, img1: List[List[int]], img2: List[List[int]]) -> int:
+    def largestOverlap(self, img1: list[list[int]], img2: list[list[int]]) -> int:
         n = len(img1)
 
         list1 = [(r, c) for r in range(n) for c in range(n) if img1[r][c] == 1]

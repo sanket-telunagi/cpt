@@ -3,8 +3,6 @@
 # Date: 2026-05-05
 #
 
-from typing import Optional
-
 
 # Definition for singly-linked list.
 class ListNode:
@@ -14,7 +12,7 @@ class ListNode:
 
 
 class Solution:
-    def rotateRight(self, head: Optional[ListNode], k: int) -> Optional[ListNode]:
+    def rotateRight(self, head: ListNode | None, k: int) -> ListNode | None:
         if not head:
             return head
         nums = []

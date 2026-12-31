@@ -3,18 +3,16 @@
 # Date: 2026-01-24
 #
 
-from typing import List
-
 
 class Solution:
-    def minPairSum(self, nums: List[int]) -> int:
+    def minPairSum(self, nums: list[int]) -> int:
         # works but lets try without sorting
         nums.sort()
 
         pair_sum = []
 
         for i in range(len(nums) // 2):
-            pair_sum.append((nums[i] + nums[-(i + 1)]))
+            pair_sum.append(nums[i] + nums[-(i + 1)])
 
         return max(pair_sum)
 

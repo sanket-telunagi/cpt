@@ -3,11 +3,9 @@
 # Date: 2026-05-21
 #
 
-from typing import List
-
 
 class Solution:
-    def longestCommonPrefix(self, arr1: List[int], arr2: List[int]) -> int:
+    def longestCommonPrefix(self, arr1: list[int], arr2: list[int]) -> int:
 
         # use as hash table
         hash = set(arr1)

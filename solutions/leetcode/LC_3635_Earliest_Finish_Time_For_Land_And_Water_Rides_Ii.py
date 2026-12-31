@@ -2,16 +2,15 @@
 # Platform: LeetCode
 # Date: 2026-06-03
 #
-from typing import List
 
 
 class Solution:
     def earliestFinishTime(
         self,
-        landStartTime: List[int],
-        landDuration: List[int],
-        waterStartTime: List[int],
-        waterDuration: List[int],
+        landStartTime: list[int],
+        landDuration: list[int],
+        waterStartTime: list[int],
+        waterDuration: list[int],
     ) -> int:
 
         def _(s1, s2, d1, d2):

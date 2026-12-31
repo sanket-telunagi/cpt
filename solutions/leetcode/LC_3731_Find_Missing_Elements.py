@@ -3,11 +3,10 @@
 # Date: 2026-08-04
 #
 #
-from typing import List
 
 
 class Solution:
-    def findMissingElements(self, nums: List[int]) -> List[int]:
+    def findMissingElements(self, nums: list[int]) -> list[int]:
         mx = max(nums)
         lx = min(nums)
         res = []

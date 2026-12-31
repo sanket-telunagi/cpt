@@ -19,4 +19,4 @@ for _ in range(int(input())):
     if len(dist) < k:
         print(-1)
     else:
-        print(sum(list(sorted(list(dist.values())))[:k]))
+        print(sum(sorted(list(dist.values()))[:k]))

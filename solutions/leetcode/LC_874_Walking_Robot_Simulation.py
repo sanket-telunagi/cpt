@@ -3,11 +3,9 @@
 # Date: 2026-04-06
 #
 
-from typing import List
-
 
 class Solution:
-    def robotSim(self, commands: List[int], obstacles: List[List[int]]) -> int:
+    def robotSim(self, commands: list[int], obstacles: list[list[int]]) -> int:
         dir_map = {"east": (1, 0), "west": (-1, 0), "south": (0, -1), "north": (0, 1)}
 
         face_map = {

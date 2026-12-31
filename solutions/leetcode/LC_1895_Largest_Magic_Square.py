@@ -3,12 +3,11 @@
 # Date: 2026-01-18
 #
 
-from typing import List
 from itertools import accumulate
 
 
 class Solution:
-    def largestMagicSquare(self, grid: List[List[int]]) -> int:
+    def largestMagicSquare(self, grid: list[list[int]]) -> int:
         ans, n, m = 1, len(grid), len(grid[0])
         horizontal = [list(accumulate(grid[i])) + [0] for i in range(n)]
         vertical = [list(accumulate(list(zip(*grid))[j])) + [0] for j in range(m)]

@@ -1,16 +1,17 @@
 """CP Tracker CLI - Manage competitive programming solutions."""
 
-import typer
 from datetime import datetime
+
+import typer
+from rich import print as rprint
 from rich.console import Console
 from rich.panel import Panel
 from rich.prompt import Prompt
 from rich.table import Table
-from rich import print as rprint
 
 from database import ProblemDB
 from file_ops import create_solution_file, slugify
-from utils import get_difficulty_color, normalize_language, get_platform_file_prefix
+from utils import get_difficulty_color, get_platform_file_prefix, normalize_language
 
 app = typer.Typer()
 console = Console()

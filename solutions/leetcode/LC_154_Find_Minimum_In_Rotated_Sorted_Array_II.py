@@ -3,9 +3,7 @@
 # Date: 2026-05-16
 #
 
-from typing import List
-
 
 class Solution:
-    def findMin(self, nums: List[int]) -> int:
+    def findMin(self, nums: list[int]) -> int:
         return min(nums)

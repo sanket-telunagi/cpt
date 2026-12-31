@@ -24,9 +24,7 @@ class Solution:
                     _curr = digits[d]
                     _next = digits[d + 1]
 
-                    if _prev < _curr > _next:
-                        res += 1
-                    elif _prev > _curr < _next:
+                    if _prev < _curr > _next or _prev > _curr < _next:
                         res += 1
 
         return res

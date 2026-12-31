@@ -2,11 +2,10 @@
 # Platform: LeetCode
 # Date: 2026-08-01
 #
-from typing import List
 
 
 class Solution:
-    def predictTheWinner(self, nums: List[int]) -> bool:
+    def predictTheWinner(self, nums: list[int]) -> bool:
         n = len(nums)
         if n % 2 == 0:
             return True
